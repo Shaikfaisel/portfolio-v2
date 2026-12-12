@@ -9,10 +9,10 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!el) return;
 
     const roles = [
-        "Python Developer",
-        "AI / ML Engineer",
-        "Full Stack Developer",
-        "Electronics & Communication Engineer"
+        "Electronics & Communication Engineer",
+        "Software Developer",
+        "AI / ML Engineer"
+        
     ];
 
     let roleIndex = 0;
